@@ -1,0 +1,17 @@
+{
+		"version": "1.0.0.0",
+		"author": {"name":"pbivizedit.com","email":"support@pbivizedit.com"},
+		"resources": [
+			{
+				"resourceId": "rId0",
+				"sourceType": 5,
+				"file": "resources/circleCard9B575A12000847249893A21604D55C67.pbiviz.json"
+			}
+		],
+		"visual": {"name":"circleCard","displayName":"CircleCard","guid":"circleCard9B575A12000847249893A21604D55C67","visualClassName":"Visual","version":"1.0.0.0","description":"NA","supportUrl":"https://pbivizedit.com/contact","gitHubUrl":""},
+		"metadata": {
+			"pbivizjson": {
+				"resourceId": "rId0"
+			}
+		}
+	}
